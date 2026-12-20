@@ -1,0 +1,20 @@
+{
+    "schema": 1,
+    "author": "@RabNedoCoder",
+    "title": "Glyph Gallery Library",
+    "description": "",
+    "updatedAtMs": 1797800144543,
+    "items": [
+        {
+            "id": "open-source",
+            "path": "glyphs/open-source.json",
+            "title": "Open source",
+            "deviceVersion": 4,
+            "category": "Арт",
+            "tags": [
+                "13x13"
+            ],
+            "updatedAtMs": 1797800144543
+        }
+    ]
+}
