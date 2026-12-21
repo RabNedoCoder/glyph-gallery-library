@@ -3,8 +3,21 @@
     "author": "@RabNedoCoder",
     "title": "Glyph Gallery Library",
     "description": "",
-    "updatedAtMs": 1797800144543,
+    "updatedAtMs": 1797829405242,
     "items": [
+        {
+            "id": "altsquad-logo",
+            "path": "glyphs/altsquad-logo.json",
+            "title": "AltSquad logo",
+            "deviceVersion": 4,
+            "category": "Арт",
+            "tags": [
+                "AltSquad",
+                "иконки",
+                "13x13"
+            ],
+            "updatedAtMs": 1797829405242
+        },
         {
             "id": "open-source",
             "path": "glyphs/open-source.json",
