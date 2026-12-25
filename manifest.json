@@ -3,17 +3,8 @@
     "author": "@RabNedoCoder",
     "title": "Glyph Gallery Library",
     "description": "",
-    "updatedAtMs": 1798236483707,
+    "updatedAtMs": 1798236496008,
     "items": [
-        {
-            "id": "silly-boykisser",
-            "path": "glyphs/silly-boykisser.json",
-            "title": "Silly Boykisser",
-            "deviceVersion": 1,
-            "category": "Арт",
-            "tags": [],
-            "updatedAtMs": 1798236432886
-        },
         {
             "id": "altsquad-logo",
             "path": "glyphs/altsquad-logo.json",
